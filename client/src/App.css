@@ -1,0 +1,56 @@
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background-color: #f8f9fa; /* Nền sáng Bootstrap */
+  color: #212529;            /* Màu chữ đen mặc định */
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2em;
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.app-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 280px;
+  height: 100vh;
+  background-color: #343a40;
+  color: #fff;
+  z-index: 1030;
+  overflow-y: auto;
+}
+
+.app-sidebar .nav-link {
+  color: #adb5bd;
+  padding: 0.75rem 1rem;
+}
+
+.app-sidebar .nav-link.active,
+.app-sidebar .nav-link:hover {
+  background-color: #495057;
+  color: #fff;
+}
+
+.app-sidebar .nav-header {
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  color: #ced4da;
+  text-transform: uppercase;
+}

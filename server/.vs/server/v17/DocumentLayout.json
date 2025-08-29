@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B29EF15E-E388-408E-8DAE-5C835C5E0BEB}|server.csproj|c:\\users\\galaxy\\desktop\\mm\\server\\services\\crawlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B29EF15E-E388-408E-8DAE-5C835C5E0BEB}|server.csproj|solutionrelative:services\\crawlerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrawlerService.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\CrawlerService.cs",
+              "RelativeDocumentMoniker": "Services\\CrawlerService.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\CrawlerService.cs",
+              "RelativeToolTip": "Services\\CrawlerService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T10:20:27.884Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

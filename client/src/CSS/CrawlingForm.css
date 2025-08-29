@@ -1,0 +1,48 @@
+﻿/* Basic layout tweaks */
+.crawl-form-container {
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+/* Disabled button styling: use disabled attribute, but DO NOT set pointer-events:none globally */
+.crawl-btn {
+	transition: background-color 0.15s ease, transform 0.08s ease;
+}
+
+	/* Slight lift on hover when active */
+	.crawl-btn.active:hover {
+		transform: translateY(-2px);
+	}
+
+	/* When disabled, make it look disabled but keep pointer-events default
+   so debugging clicks still register in devtools. The disabled attribute
+   already prevents onClick from firing in React-Bootstrap. */
+	.crawl-btn.disabled,
+	.crawl-btn:disabled {
+		background-color: #d6d6d6 !important;
+		color: #888 !important;
+		border-color: #d6d6d6 !important;
+		cursor: not-allowed !important;
+		box-shadow: none !important;
+		opacity: 1 !important;
+		/* IMPORTANT: do not use pointer-events: none here to avoid invisible overlays blocking clicks during dev */
+	}
+
+/* Mark invalid selected rows to notify user */
+tr.row-invalid td {
+	background: #fff6f6;
+	border-left: 4px solid #ffb3b3;
+}
+
+/* Spinner small tweak */
+.btn .spinner-border {
+	vertical-align: middle;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.crawl-btn {
+		padding: 8px 14px;
+		font-size: 0.95rem;
+	}
+}

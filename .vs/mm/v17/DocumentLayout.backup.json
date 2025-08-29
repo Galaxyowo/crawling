@@ -1,0 +1,342 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Galaxy\\Desktop\\mm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\CrawlerResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\CrawlerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Services\\CrawlerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\ICrawlerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Services\\ICrawlerService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\CrawlConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ProductMetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\ProductMetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerRunRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\CrawlerRunRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlingCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\CrawlingCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ClassNameItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\ClassNameItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductMetadataDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\ProductMetadataDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\ProductDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\DataCategoryDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\DataCategoryDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlingCategoryDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\CrawlingCategoryDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlerResultDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\CrawlerResultDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlConfigDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\CrawlConfigDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlClassNamesBatchDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\DTO\\CrawlClassNamesBatchDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Controllers\\CrawlerController .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Controllers\\CrawlerController .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\DataCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Models\\DataCategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrawlerService.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\CrawlerService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\CrawlerService.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\CrawlerService.cs",
+              "RelativeToolTip": "server\\Services\\CrawlerService.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAwwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T19:15:22.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrawlerResult.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerResult.cs",
+              "RelativeDocumentMoniker": "server\\Models\\CrawlerResult.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerResult.cs",
+              "RelativeToolTip": "server\\Models\\CrawlerResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:52:45.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICrawlerService.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\ICrawlerService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\ICrawlerService.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Services\\ICrawlerService.cs",
+              "RelativeToolTip": "server\\Services\\ICrawlerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:00:20.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "server\\Models\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "server\\Models\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T01:13:55.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrawlConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlConfig.cs",
+              "RelativeDocumentMoniker": "server\\Models\\CrawlConfig.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlConfig.cs",
+              "RelativeToolTip": "server\\Models\\CrawlConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:40:23.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "server\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\Product.cs",
+              "RelativeToolTip": "server\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:52:54.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ProductMetadata.cs",
+              "RelativeDocumentMoniker": "server\\Models\\ProductMetadata.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ProductMetadata.cs",
+              "RelativeToolTip": "server\\Models\\ProductMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T01:12:58.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CrawlerRunRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerRunRequest.cs",
+              "RelativeDocumentMoniker": "server\\Models\\CrawlerRunRequest.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlerRunRequest.cs",
+              "RelativeToolTip": "server\\Models\\CrawlerRunRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:41:30.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CrawlingCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlingCategory.cs",
+              "RelativeDocumentMoniker": "server\\Models\\CrawlingCategory.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\CrawlingCategory.cs",
+              "RelativeToolTip": "server\\Models\\CrawlingCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:51:28.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClassNameItem.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ClassNameItem.cs",
+              "RelativeDocumentMoniker": "server\\Models\\ClassNameItem.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\ClassNameItem.cs",
+              "RelativeToolTip": "server\\Models\\ClassNameItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:40:30.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductMetadataDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductMetadataDTO.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\ProductMetadataDTO.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductMetadataDTO.cs",
+              "RelativeToolTip": "server\\DTO\\ProductMetadataDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T01:12:49.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DataCategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\DataCategoryDTO.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\DataCategoryDTO.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\DataCategoryDTO.cs",
+              "RelativeToolTip": "server\\DTO\\DataCategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:51:48.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\ProductDTO.cs",
+              "RelativeToolTip": "server\\DTO\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:51:47.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CrawlingCategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlingCategoryDTO.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\CrawlingCategoryDTO.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlingCategoryDTO.cs",
+              "RelativeToolTip": "server\\DTO\\CrawlingCategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:51:51.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CrawlerResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlerResultDto.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\CrawlerResultDto.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlerResultDto.cs",
+              "RelativeToolTip": "server\\DTO\\CrawlerResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T00:09:19.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CrawlConfigDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlConfigDTO.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\CrawlConfigDTO.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlConfigDTO.cs",
+              "RelativeToolTip": "server\\DTO\\CrawlConfigDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:29:11.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CrawlClassNamesBatchDto.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlClassNamesBatchDto.cs",
+              "RelativeDocumentMoniker": "server\\DTO\\CrawlClassNamesBatchDto.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\DTO\\CrawlClassNamesBatchDto.cs",
+              "RelativeToolTip": "server\\DTO\\CrawlClassNamesBatchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T23:51:05.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CrawlerController .cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Controllers\\CrawlerController .cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\CrawlerController .cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Controllers\\CrawlerController .cs",
+              "RelativeToolTip": "server\\Controllers\\CrawlerController .cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:43:23.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DataCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\DataCategory.cs",
+              "RelativeDocumentMoniker": "server\\Models\\DataCategory.cs",
+              "ToolTip": "C:\\Users\\Galaxy\\Desktop\\mm\\server\\Models\\DataCategory.cs",
+              "RelativeToolTip": "server\\Models\\DataCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:52:52.967Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

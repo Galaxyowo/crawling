@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\client",
+    "\\client\\src",
+    "\\client\\src\\pages",
+    "\\client\\src\\pages\\CrawlingForm",
+    "\\server",
+    "\\server\\Controllers",
+    "\\server\\Controllers\\CrawlCategory",
+    "\\server\\Controllers\\DataCategory",
+    "\\server\\DTO"
+  ],
+  "SelectedNode": "\\server\\Services\\ICrawlerService.cs",
+  "PreviewInSolutionExplorer": false
+}
